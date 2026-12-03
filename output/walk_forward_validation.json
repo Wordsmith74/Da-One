@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:21:35.703991+00:00",
+  "generated_at": "2026-12-03T12:59:47.349436+00:00",
   "method": "chronological_split walk-forward (train_frac=0.6)",
   "min_sample_size_train": 15,
   "min_sample_size_test": 8,
